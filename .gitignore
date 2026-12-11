@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# OpenCode local state
+.opencode/
+opencode.json
+opencode.jsonc
+
+# Assessment output (keep scans and artifacts out of the repo)
+*-scan/
+artifacts/
+*.log
+
+# Python/Node leftovers
+__pycache__/
+node_modules/
